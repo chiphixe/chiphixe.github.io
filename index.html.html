@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Tính Xe Thông Minh – Công cụ tính chi phí mua và sử dụng xe</title>
+<meta name="description" content="Công cụ miễn phí giúp tính khoản trả góp, chi phí nhiên liệu và ngân sách sở hữu ô tô, xe máy. Dễ dùng, nhanh và không cần đăng ký.">
+<meta name="keywords" content="tính trả góp ô tô, tính trả góp xe máy, chi phí nuôi xe, tính tiền xăng, công cụ mua xe">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{--bg:#f4f6fa;--ink:#172033;--muted:#687386;--line:#e4e8ef;--brand:#2563eb;--dark:#101827;--green:#0f9f6e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--dark);color:white}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:20px}.logo{font-weight:850;font-size:21px;letter-spacing:-.5px}.logo span{color:#75a7ff}.nav{display:flex;gap:22px;color:#d6deeb;font-size:14px}.hero{padding:56px 0 64px;background:radial-gradient(circle at 80% 15%,#263e66 0,transparent 32%),var(--dark);color:white}.eyebrow{color:#9dbdff;font-size:13px;font-weight:750;text-transform:uppercase;letter-spacing:1.3px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-1.7px;max-width:720px;margin:14px 0}.hero p{color:#c7d1e1;max-width:650px;margin:0;font-size:17px}.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.tag{border:1px solid #3b4b65;border-radius:99px;padding:7px 12px;color:#dbe6f8;font-size:13px}
+main{padding:34px 0 70px}.section-title{font-size:25px;letter-spacing:-.6px;margin:0 0 7px}.sub{color:var(--muted);margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 7px 24px #18243a08}.card h2{font-size:19px;margin:0 0 5px}.desc{color:var(--muted);font-size:14px;margin:0 0 19px}.field{margin:14px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select{width:100%;border:1px solid #d7deea;border-radius:10px;padding:12px 13px;font:inherit;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--brand);box-shadow:0 0 0 3px #2563eb18}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;background:var(--brand);color:white;border-radius:10px;padding:12px 17px;font-weight:750;font-size:14px;cursor:pointer;width:100%;margin-top:5px}.btn:hover{background:#1d4ed8}.result{margin-top:16px;background:#eff6ff;border:1px solid #d8e7ff;border-radius:12px;padding:15px;display:none}.result strong{display:block;font-size:24px;color:#1749a6;letter-spacing:-.5px}.result small{color:#50627d}.result .split{display:flex;justify-content:space-between;gap:12px;padding-top:9px;margin-top:9px;border-top:1px solid #d7e5fa;font-size:14px}
+.ad{margin:25px 0;background:#fff;border:1px dashed #b8c2d2;border-radius:14px;min-height:104px;display:flex;align-items:center;justify-content:center;text-align:center;color:#8a94a5;font-size:12px;padding:18px}.ad b{display:block;color:#697588;font-size:11px;letter-spacing:1px;margin-bottom:4px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.feature{background:white;border:1px solid var(--line);border-radius:14px;padding:17px}.feature .ico{font-size:23px}.feature b{display:block;margin:7px 0 3px}.feature p{margin:0;color:var(--muted);font-size:13px}
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.article{background:white;border:1px solid var(--line);border-radius:14px;padding:18px}.article small{color:var(--brand);font-weight:750}.article h3{font-size:16px;line-height:1.35;margin:9px 0}.article p{font-size:13px;color:var(--muted);margin:0}
+.notice{font-size:13px;color:var(--muted);background:#eef1f6;border-radius:12px;padding:15px;margin-top:24px}
+footer{background:var(--dark);color:#c8d2e1;padding:30px 0;font-size:13px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{max-width:650px;color:#9eacc0}
+@media(max-width:760px){.nav{display:none}.grid{grid-template-columns:1fr}.features,.articles{grid-template-columns:1fr}.hero{padding:43px 0 50px}.card{padding:19px}.two{gap:9px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <a class="logo" href="#">TÍNH XE <span>THÔNG MINH</span></a>
+  <nav class="nav"><a href="#cong-cu">Công cụ miễn phí</a><a href="#kien-thuc">Kiến thức mua xe</a><a href="#lien-he">Liên hệ</a></nav>
+ </div>
+ <section class="hero"><div class="wrap">
+  <div class="eyebrow">Công cụ miễn phí · Không cần đăng ký</div>
+  <h1>Tính trước chi phí.<br>Chọn xe tự tin hơn.</h1>
+  <p>Các công cụ đơn giản giúp bạn ước tính khoản trả góp, tiền nhiên liệu và ngân sách sử dụng xe — hoàn toàn miễn phí.</p>
+  <div class="hero-tags"><span class="tag">✓ Dễ sử dụng</span><span class="tag">✓ Tính ngay trên máy</span><span class="tag">✓ Không lưu dữ liệu cá nhân</span></div>
+ </div></section>
+</header>
+<main class="wrap">
+ <section id="cong-cu">
+  <h2 class="section-title">Công cụ tính toán miễn phí</h2>
+  <p class="sub">Nhập số liệu của bạn để nhận kết quả ước tính tức thì.</p>
+  <div class="grid">
+   <article class="card">
+    <h2>🚘 Tính khoản trả góp xe</h2><p class="desc">Ước tính số tiền phải trả mỗi tháng theo dư nợ giảm dần.</p>
+    <div class="field"><label for="price">Giá xe (đồng)</label><input id="price" type="number" min="0" value="600000000"></div>
+    <div class="two">
+     <div class="field"><label for="down">Trả trước (%)</label><input id="down" type="number" min="0" max="100" value="30"></div>
+     <div class="field"><label for="rate">Lãi suất năm (%)</label><input id="rate" type="number" min="0" step=".1" value="9"></div>
+    </div>
+    <div class="field"><label for="months">Thời hạn vay</label><select id="months"><option value="12">12 tháng</option><option value="24">24 tháng</option><option value="36">36 tháng</option><option value="48">48 tháng</option><option value="60" selected>60 tháng</option><option value="72">72 tháng</option><option value="84">84 tháng</option><option value="96">96 tháng</option></select></div>
+    <button class="btn" onclick="loanCalc()">Tính khoản trả góp</button>
+    <div class="result" id="loanResult" aria-live="polite"></div>
+   </article>
+   <article class="card">
+    <h2>⛽ Tính chi phí nhiên liệu</h2><p class="desc">Ước tính số tiền xăng/dầu cần chi mỗi tháng.</p>
+    <div class="two">
+     <div class="field"><label for="distance">Quãng đường mỗi ngày (km)</label><input id="distance" type="number" min="0" value="30"></div>
+     <div class="field"><label for="efficiency">Mức tiêu thụ (lít/100 km)</label><input id="efficiency" type="number" min=".1" step=".1" value="7"></div>
+    </div>
+    <div class="field"><label for="fuelPrice">Giá nhiên liệu (đồng/lít)</label><input id="fuelPrice" type="number" min="0" value="25000"></div>
+    <div class="field"><label for="days">Số ngày di chuyển mỗi tháng</label><input id="days" type="number" min="0" max="31" value="26"></div>
+    <button class="btn" onclick="fuelCalc()">Tính chi phí nhiên liệu</button>
+    <div class="result" id="fuelResult" aria-live="polite"></div>
+   </article>
+  </div>
+ </section>
+ <div class="ad"><div><b>VỊ TRÍ QUẢNG CÁO</b>Khu vực dành cho Google AdSense hoặc đối tác quảng cáo sau khi website được phê duyệt.</div></div>
+ <section>
+  <h2 class="section-title">Vì sao nên dùng Tính Xe Thông Minh?</h2>
+  <div class="features">
+   <div class="feature"><div class="ico">⚡</div><b>Kết quả tức thì</b><p>Tính toán trực tiếp trên trình duyệt, không cần tạo tài khoản.</p></div>
+   <div class="feature"><div class="ico">🔒</div><b>Riêng tư</b><p>Dữ liệu nhập vào chỉ được dùng để tính kết quả trên thiết bị của bạn.</p></div>
+   <div class="feature"><div class="ico">📱</div><b>Dùng tốt trên điện thoại</b><p>Giao diện tự điều chỉnh cho màn hình điện thoại, máy tính bảng và máy tính.</p></div>
+  </div>
+ </section>
+ <div class="ad"><div><b>VỊ TRÍ QUẢNG CÁO</b>Khu vực quảng cáo nội dung — chỉ hiển thị quảng cáo sau khi tích hợp và được chấp thuận.</div></div>
+ <section id="kien-thuc">
+  <h2 class="section-title">Kiến thức mua và sử dụng xe</h2>
+  <p class="sub">Những điều nên kiểm tra trước khi quyết định mua xe.</p>
+  <div class="articles">
+   <article class="article"><small>HƯỚNG DẪN</small><h3>Đừng chỉ nhìn vào số tiền trả góp mỗi tháng</h3><p>Hãy tính cả khoản trả trước, lãi vay, bảo hiểm, nhiên liệu, gửi xe và bảo dưỡng để biết tổng ngân sách.</p></article>
+   <article class="article"><small>MẸO TÀI CHÍNH</small><h3>Cách lập ngân sách sử dụng xe hàng tháng</h3><p>Ghi lại quãng đường đi, mức tiêu thụ nhiên liệu và các chi phí định kỳ để dự trù sát thực tế hơn.</p></article>
+   <article class="article"><small>LƯU Ý</small><h3>Ba điều cần hỏi khi vay mua xe</h3><p>Hỏi rõ lãi suất ưu đãi áp dụng trong bao lâu, lãi suất sau ưu đãi và các khoản phí liên quan.</p></article>
+  </div>
+  <div class="notice"><b>Lưu ý:</b> Kết quả chỉ mang tính tham khảo. Khoản vay thực tế có thể khác tùy cách tính lãi, phí, lịch thanh toán và điều kiện của bên cho vay. Chi phí nhiên liệu phụ thuộc giá bán tại thời điểm mua và điều kiện vận hành.</div>
+ </section>
+ <section id="lien-he" style="margin-top:32px">
+  <h2 class="section-title">Liên hệ & hợp tác</h2>
+  <p class="sub">Email: <a href="mailto:contact@example.com" style="color:#2563eb">contact@example.com</a> (hãy thay bằng email quản lý website của bạn trước khi xuất bản).</p>
+ </section>
+</main>
+<footer><div class="wrap foot"><div><b>TÍNH XE THÔNG MINH</b><p>Công cụ tham khảo miễn phí hỗ trợ người dùng ước tính chi phí mua và sử dụng phương tiện. Website không phải đơn vị cho vay, tư vấn tín dụng hay đại lý xe.</p></div><div>© <span id="year"></span> Tính Xe Thông Minh · Điều khoản sử dụng</div></div></footer>
+<script>
+const VND = n => new Intl.NumberFormat('vi-VN',{style:'currency',currency:'VND',maximumFractionDigits:0}).format(n);
+function show(id,html){const e=document.getElementById(id);e.innerHTML=html;e.style.display='block'}
+function loanCalc(){
+ const price=+document.getElementById('price').value, down=+document.getElementById('down').value, annual=+document.getElementById('rate').value, n=+document.getElementById('months').value;
+ if(!(price>0)||down<0||down>100||annual<0){show('loanResult','Vui lòng nhập số liệu hợp lệ.');return}
+ const principal=price*(1-down/100), r=annual/1200;
+ const payment=r===0?principal/n:principal*r/(1-Math.pow(1+r,-n));
+ const interest=payment*n-principal;
+ show('loanResult',`<small>Khoản trả hàng tháng ước tính</small><strong>${VND(payment)}</strong><div class="split"><span>Số tiền vay</span><b>${VND(principal)}</b></div><div class="split"><span>Tiền trả trước</span><b>${VND(price-principal)}</b></div><div class="split"><span>Tổng lãi ước tính</span><b>${VND(interest)}</b></div><div class="split"><span>Tổng tiền trả ngân hàng</span><b>${VND(payment*n)}</b></div>`);
+}
+function fuelCalc(){
+ const km=+document.getElementById('distance').value, eff=+document.getElementById('efficiency').value, price=+document.getElementById('fuelPrice').value, days=+document.getElementById('days').value;
+ if(km<0||!(eff>0)||price<0||days<0||days>31){show('fuelResult','Vui lòng nhập số liệu hợp lệ.');return}
+ const liters=km*days*eff/100, cost=liters*price;
+ show('fuelResult',`<small>Chi phí nhiên liệu mỗi tháng</small><strong>${VND(cost)}</strong><div class="split"><span>Quãng đường mỗi tháng</span><b>${(km*days).toLocaleString('vi-VN')} km</b></div><div class="split"><span>Nhiên liệu dự kiến</span><b>${liters.toFixed(1)} lít</b></div><div class="split"><span>Chi phí trung bình mỗi ngày</span><b>${VND(days?cost/days:0)}</b></div>`);
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
